@@ -1,0 +1,1926 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Luciane Trindade - Direito Previdenciário | Santa Maria e Região</title>
+    <meta name="description" content="Especialista em Direito Previdenciário em Santa Maria, São Vicente e região. Aposentadoria, BPC/LOAS, Salário Maternidade. Atendimento humanizado com resultados comprovados.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-brown: #524a42;
+            --secondary-brown: #927862;
+            --accent-orange: #b28a6f;
+            --white: #ffffff;
+            --black: #000000;
+            --light-gray: #f8f8f8;
+            --medium-gray: #666666;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 15px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-brown);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 40px;
+            margin-right: 10px;
+            border-radius: 8px;
+        }
+
+        .logo .highlight {
+            color: var(--accent-orange);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--primary-brown);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: var(--accent-orange);
+        }
+
+        .header-cta {
+            background: var(--accent-orange);
+            color: var(--white);
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .header-cta:hover {
+            background: var(--secondary-brown);
+            transform: translateY(-2px);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-brown);
+            cursor: pointer;
+        }
+
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: var(--white);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-nav.active {
+            display: block;
+            top: 70px;
+        }
+
+        .mobile-nav a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: var(--primary-brown);
+            border-bottom: 1px solid #f0f0f0;
+            transition: background-color 0.3s ease;
+        }
+
+        .mobile-nav a:hover {
+            background-color: var(--light-gray);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary-brown) 0%, var(--secondary-brown) 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="rgba(255,255,255,0.05)"><polygon points="0,0 1000,80 1000,100 0,100"/></svg>') no-repeat center bottom;
+            background-size: cover;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            min-height: 80vh;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-text {
+            color: var(--white);
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-text .highlight {
+            color: var(--accent-orange);
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.3rem;
+            font-weight: 400;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            color: var(--accent-orange);
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            opacity: 0.85;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--accent-orange);
+            color: var(--white);
+            padding: 18px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 8px 25px rgba(178, 138, 111, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: var(--secondary-brown);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(178, 138, 111, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            padding: 18px 35px;
+            border: 2px solid var(--white);
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-brown);
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Foto principal - estrutura para imagem real */
+        .hero-image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-photo {
+            width: 400px;
+            height: 500px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            border: 4px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .hero-photo:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+        }
+
+        /* Placeholder para quando não tiver foto */
+        .hero-placeholder {
+            width: 400px;
+            height: 500px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Stats Section */
+        .stats {
+            background: var(--white);
+            padding: 80px 0;
+            margin-top: -50px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stats-container {
+            background: var(--white);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            padding: 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--accent-orange);
+            margin-bottom: 10px;
+        }
+
+        .stat-text {
+            font-size: 1.1rem;
+            color: var(--primary-brown);
+            font-weight: 500;
+        }
+
+        /* About Section */
+        .about {
+            padding: 120px 0;
+            background: var(--light-gray);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary-brown);
+            margin-bottom: 30px;
+            line-height: 1.3;
+        }
+
+        .about-text .highlight {
+            color: var(--accent-orange);
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: var(--medium-gray);
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .about-features {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .about-features li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1rem;
+            color: var(--medium-gray);
+        }
+
+        .about-features li::before {
+            content: "✓";
+            background: var(--accent-orange);
+            color: var(--white);
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        /* Foto sobre - estrutura para imagem real */
+        .about-image-container {
+            position: relative;
+        }
+
+        .about-photo {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .about-photo:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+        }
+
+        /* Placeholder para quando não tiver foto */
+        .about-placeholder {
+            width: 100%;
+            height: 600px;
+            background: linear-gradient(135deg, var(--primary-brown), var(--secondary-brown));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .experience-badge {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: var(--accent-orange);
+            color: var(--white);
+            padding: 20px;
+            border-radius: 50%;
+            text-align: center;
+            font-weight: 700;
+            box-shadow: 0 8px 25px rgba(178, 138, 111, 0.3);
+        }
+
+        .experience-badge .number {
+            font-size: 2rem;
+            display: block;
+        }
+
+        .experience-badge .text {
+            font-size: 0.8rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 120px 0;
+            background: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-header .subtitle {
+            color: var(--accent-orange);
+            font-weight: 600;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary-brown);
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--medium-gray);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-orange), var(--secondary-brown));
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            background: linear-gradient(135deg, var(--accent-orange), var(--secondary-brown));
+            color: var(--white);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 25px;
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--primary-brown);
+            margin-bottom: 20px;
+        }
+
+        .service-card p {
+            color: var(--medium-gray);
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .service-features {
+            list-style: none;
+            text-align: left;
+        }
+
+        .service-features li {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+        }
+
+        .service-features li::before {
+            content: "•";
+            color: var(--accent-orange);
+            font-weight: bold;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 120px 0;
+            background: var(--light-gray);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 30px;
+            font-size: 6rem;
+            color: var(--accent-orange);
+            opacity: 0.3;
+            font-family: serif;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--medium-gray);
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-brown);
+            margin-bottom: 5px;
+        }
+
+        .testimonial-case {
+            font-size: 0.9rem;
+            color: var(--accent-orange);
+        }
+
+        .stars {
+            color: #FFD700;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        /* Contact Form */
+        .contact {
+            padding: 120px 0;
+            background: var(--white);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-brown);
+            margin-bottom: 25px;
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            color: var(--medium-gray);
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .contact-benefits {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .contact-benefits li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1rem;
+            color: var(--medium-gray);
+        }
+
+        .contact-benefits li::before {
+            content: "✓";
+            background: var(--accent-orange);
+            color: var(--white);
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: var(--light-gray);
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-item-icon {
+            background: var(--accent-orange);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .contact-form {
+            background: var(--light-gray);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h4 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--primary-brown);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--primary-brown);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-orange);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--accent-orange);
+            color: var(--white);
+            padding: 18px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .submit-btn:hover {
+            background: var(--secondary-brown);
+            transform: translateY(-2px);
+        }
+
+        /* Locations */
+        .locations {
+            padding: 120px 0;
+            background: var(--light-gray);
+        }
+
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .location-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .location-card:hover {
+            border-color: var(--accent-orange);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Fotos dos escritórios */
+        .office-photo {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .location-icon {
+            background: var(--accent-orange);
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 20px;
+        }
+
+        .location-card h4 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-brown);
+            margin-bottom: 20px;
+        }
+
+        .location-card p {
+            color: var(--medium-gray);
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-brown) 0%, var(--secondary-brown) 100%);
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .cta-content h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            line-height: 1.3;
+        }
+
+        .cta-content .highlight {
+            color: var(--accent-orange);
+        }
+
+        .cta-content p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-brown);
+            color: var(--white);
+            padding: 80px 0 40px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-section h4 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            color: var(--accent-orange);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            margin-bottom: 12px;
+            display: block;
+            transition: color 0.3s ease;
+            line-height: 1.6;
+        }
+
+        .footer-section a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 40px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: var(--white);
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 28px;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 8px 25px rgba(37, 211, 102, 0.8); }
+            100% { box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .stats-container {
+                padding: 40px 20px;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+
+            .stat-number {
+                font-size: 2.2rem;
+            }
+
+            .whatsapp-float {
+                width: 60px;
+                height: 60px;
+                font-size: 24px;
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .hero-placeholder,
+            .about-placeholder {
+                height: 400px;
+            }
+
+            .hero-photo,
+            .about-photo {
+                height: 400px;
+            }
+
+            .hero-photo {
+                width: 300px;
+            }
+
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .about-text h2 {
+                font-size: 2.2rem;
+            }
+
+            .cta-content h2 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+    ⚠️  IMPORTANTE: Para que as fotos apareçam, você precisa:
+    1. Criar uma pasta chamada "images" na mesma pasta do arquivo index.html
+    2. Salvar a primeira foto como "dra-luciane-hero.jpg" na pasta images/
+    3. Salvar a segunda foto como "dra-luciane-sobre.jpg" na pasta images/
+    
+    Estrutura de pastas:
+    seu-site/
+    ├── index.html
+    └── images/
+        ├── dra-luciane-hero.jpg
+        └── dra-luciane-sobre.jpg
+    -->
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <!-- Descomente a linha abaixo quando adicionar o logo -->
+                    <!-- <img src="images/logo.png" alt="Logo Luciane Trindade Advocacia"> -->
+                    Luciane <span class="highlight">Trindade</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="#inicio">Início</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#depoimentos">Depoimentos</a>
+                    <a href="#contato">Contato</a>
+                    <a href="http://wa.me/5599900447" class="header-cta">Primeiro Atendimento</a>
+                </nav>
+                <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="#inicio" onclick="closeMobileMenu()">Início</a>
+            <a href="#sobre" onclick="closeMobileMenu()">Sobre</a>
+            <a href="#servicos" onclick="closeMobileMenu()">Serviços</a>
+            <a href="#depoimentos" onclick="closeMobileMenu()">Depoimentos</a>
+            <a href="#contato" onclick="closeMobileMenu()">Contato</a>
+            <a href="http://wa.me/5599900447" onclick="closeMobileMenu()" style="background: var(--accent-orange); color: var(--white); margin: 10px; border-radius: 10px;">Primeiro Atendimento</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Conquiste Seus <span class="highlight">Direitos Previdenciários</span></h1>
+                    <p class="subtitle">Especialista em Direito Previdenciário</p>
+                    <p>
+                        Sou Luciane Trindade, advogada apaixonada pelo Direito Previdenciário e, acima de tudo, pelas histórias que encontro em cada cliente. 
+                        Protejo e valorizo seu patrimônio previdenciário com estratégias inovadoras e atendimento humanizado.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="http://wa.me/5599900447" class="btn-primary">
+                            <i class="fas fa-calendar-check"></i>
+                            Primeiro Atendimento
+                        </a>
+                        <a href="#sobre" class="btn-secondary">
+                            <i class="fas fa-user"></i>
+                            Conheça Minha História
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-container">
+                        <img src="images/dra-luciane-hero.jpg" alt="Dra. Luciane Trindade - Advogada Especialista em Direito Previdenciário" class="hero-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-text">Casos Atendidos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-text">Taxa de Sucesso</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-text">Anos de Experiência</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-text">Escritórios</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Dra. <span class="highlight">Luciane Trindade</span></h2>
+                    <p>
+                        Sou Luciane Trindade, advogada apaixonada pelo Direito Previdenciário e, acima de tudo, pelas histórias que encontro em cada cliente.
+                    </p>
+                    <p>
+                        Acredito que cada pessoa carrega consigo um patrimônio previdenciário construído ao longo da vida, fruto de anos de dedicação e trabalho. Esse patrimônio merece ser protegido e valorizado com respeito, atenção, estratégia e acolhimento.
+                    </p>
+                    <p>
+                        Com formações e especializações focadas em estratégias inovadoras, atuo para maximizar o êxito na via administrativa, evitando litígios desnecessários e garantindo resultados efetivos.
+                    </p>
+                    <p>
+                        Minha atuação é completa: <strong>antes, durante e depois da concessão do benefício</strong>.
+                    </p>
+                    <ul class="about-features">
+                        <li>Patrimônio previdenciário valorizado</li>
+                        <li>Estratégias inovadoras e efetivas</li>
+                        <li>Foco na via administrativa</li>
+                        <li>Atuação completa: antes, durante e depois</li>
+                        <li>Atendimento com respeito e acolhimento</li>
+                        <li>Primeira consulta para conhecer sua história</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-container">
+                        <img src="images/dra-luciane-sobre.jpg" alt="Dra. Luciane Trindade em seu escritório" class="about-photo">
+                        <div class="experience-badge">
+                            <span class="number">10+</span>
+                            <span class="text">Anos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <div class="subtitle">Nossos Serviços</div>
+                <h2>Como Podemos <span class="highlight">Ajudar Você</span></h2>
+                <p>
+                    Oferecemos serviços especializados em Direito Previdenciário para garantir seus direitos 
+                    e benefícios com total segurança jurídica.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-clock"></i>
+                    </div>
+                    <h3>Aposentadoria</h3>
+                    <p>Orientação completa para aposentadoria por tempo de contribuição, idade, ou especial.</p>
+                    <ul class="service-features">
+                        <li>Aposentadoria por tempo de contribuição</li>
+                        <li>Aposentadoria por idade</li>
+                        <li>Aposentadoria especial</li>
+                        <li>Revisão de aposentadoria</li>
+                        <li>Planejamento previdenciário</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>BPC/LOAS</h3>
+                    <p>Benefício de Prestação Continuada para idosos e pessoas com deficiência de baixa renda.</p>
+                    <ul class="service-features">
+                        <li>Análise de requisitos</li>
+                        <li>Documentação necessária</li>
+                        <li>Acompanhamento do processo</li>
+                        <li>Recursos em caso de negativa</li>
+                        <li>Revisão de benefícios</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Salário Maternidade</h3>
+                    <p>Auxílio para mães trabalhadoras durante o período de licença maternidade.</p>
+                    <ul class="service-features">
+                        <li>Salário maternidade urbano</li>
+                        <li>Salário maternidade rural</li>
+                        <li>Adoção e guarda judicial</li>
+                        <li>Aborto não criminoso</li>
+                        <li>Orientação sobre direitos</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Benefício por Incapacidade</h3>
+                    <p>Auxílio-doença e aposentadoria por invalidez para quem não pode trabalhar.</p>
+                    <ul class="service-features">
+                        <li>Auxílio-doença</li>
+                        <li>Aposentadoria por invalidez</li>
+                        <li>Auxílio-acidente</li>
+                        <li>Perícia médica</li>
+                        <li>Recursos administrativos</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart-broken"></i>
+                    </div>
+                    <h3>Pensão por Morte</h3>
+                    <p>Benefício destinado aos dependentes do segurado que vier a falecer.</p>
+                    <ul class="service-features">
+                        <li>Pensão urbana e rural</li>
+                        <li>Comprovação de dependência</li>
+                        <li>Documentação necessária</li>
+                        <li>Revisão de valores</li>
+                        <li>Habilitação de dependentes</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Auxílio-Acidente</h3>
+                    <p>Indenização para trabalhadores que sofrem acidentes ou doenças ocupacionais.</p>
+                    <ul class="service-features">
+                        <li>Acidente de trabalho</li>
+                        <li>Doenças ocupacionais</li>
+                        <li>Sequelas permanentes</li>
+                        <li>CAT - Comunicação de Acidente</li>
+                        <li>Perícia técnica</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Planejamento Previdenciário</h3>
+                    <p>Estratégias personalizadas para otimizar sua aposentadoria e maximizar benefícios.</p>
+                    <ul class="service-features">
+                        <li>Análise de tempo de contribuição</li>
+                        <li>Simulação de aposentadoria</li>
+                        <li>Estratégias de otimização</li>
+                        <li>Reconhecimento de tempo especial</li>
+                        <li>Organização documental</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tractor"></i>
+                    </div>
+                    <h3>Planejamento Rural</h3>
+                    <p>Especialização em direitos previdenciários para trabalhadores rurais.</p>
+                    <ul class="service-features">
+                        <li>Aposentadoria rural por idade</li>
+                        <li>Comprovação de atividade rural</li>
+                        <li>Documentação específica</li>
+                        <li>Tempo de contribuição rural</li>
+                        <li>Benefícios rurais especiais</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Servidor Público</h3>
+                    <p>Orientação previdenciária específica para servidores públicos federais, estaduais e municipais.</p>
+                    <ul class="service-features">
+                        <li>Aposentadoria do servidor público</li>
+                        <li>Regime próprio (RPPS)</li>
+                        <li>Abono permanência</li>
+                        <li>Contagem recíproca de tempo</li>
+                        <li>Revisão de proventos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <div class="subtitle">Depoimentos</div>
+                <h2>O Que Nossos <span class="highlight">Clientes</span> Dizem</h2>
+                <p>
+                    Veja os resultados alcançados e a satisfação de quem confiou em nosso trabalho.
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Consegui minha aposentadoria depois de anos tentando sozinha. A Dra. Luciane foi muito atenciosa e explicou tudo de forma clara. Recomendo!"
+                    </p>
+                    <div class="testimonial-author">M.S.</div>
+                    <div class="testimonial-case">Aposentadoria por Idade</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Meu filho conseguiu o BPC/LOAS graças ao trabalho excepcional da doutora. Processo rápido e resultado positivo!"
+                    </p>
+                    <div class="testimonial-author">J.S.</div>
+                    <div class="testimonial-case">BPC/LOAS</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Excelente profissional! Conseguiu reverter a negativa do meu auxílio-doença e ainda orientou sobre meus direitos."
+                    </p>
+                    <div class="testimonial-author">A.C.</div>
+                    <div class="testimonial-case">Auxílio-Doença</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "A Dra. Luciane fez a revisão da minha aposentadoria e conseguiu um aumento significativo no valor. Trabalho impecável!"
+                    </p>
+                    <div class="testimonial-author">R.F.</div>
+                    <div class="testimonial-case">Revisão de Aposentadoria</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Recebi meu salário maternidade rapidamente graças à competência da Dra. Luciane. Ela me explicou todos os meus direitos."
+                    </p>
+                    <div class="testimonial-author">C.R.</div>
+                    <div class="testimonial-case">Salário Maternidade</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Trabalho rural a vida toda e consegui minha aposentadoria. A Dra. Luciane organizou toda documentação e provou meu tempo rural."
+                    </p>
+                    <div class="testimonial-author">A.S.</div>
+                    <div class="testimonial-case">Aposentadoria Rural</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <div class="section-header">
+                <div class="subtitle">Entre em Contato</div>
+                <h2>Vamos Conversar Sobre Sua <span class="highlight">História</span></h2>
+                <p>
+                    Agende sua consulta e tire todas as suas dúvidas sobre direitos previdenciários.
+                </p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Entre em <span class="highlight">Contato</span></h3>
+                    <p>
+                        Cada pessoa tem uma história única e um patrimônio previdenciário que merece ser protegido. 
+                        Entre em contato para descobrirmos juntos como garantir seus direitos.
+                    </p>
+                    
+                    <ul class="contact-benefits">
+                        <li>Proteção do seu patrimônio previdenciário</li>
+                        <li>Estratégias inovadoras e personalizadas</li>
+                        <li>Atendimento humanizado e acolhedor</li>
+                        <li>Foco na via administrativa</li>
+                        <li>Acompanhamento antes, durante e depois</li>
+                    </ul>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <strong>WhatsApp</strong><br>
+                                (55) 99900-0447
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <strong>Telefone</strong><br>
+                                (55) 99611-5164
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <strong>E-mail</strong><br>
+                                contato@lucianetrindade.adv.br
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h4>Solicite sua Consulta</h4>
+                    <form>
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefone">Telefone/WhatsApp</label>
+                            <input type="tel" id="telefone" name="telefone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="assunto">Tipo de Caso</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione o tipo de caso</option>
+                                <option value="aposentadoria">Aposentadoria</option>
+                                <option value="bpc-loas">BPC/LOAS</option>
+                                <option value="salario-maternidade">Salário Maternidade</option>
+                                <option value="beneficio-incapacidade">Benefício por Incapacidade</option>
+                                <option value="pensao-morte">Pensão por Morte</option>
+                                <option value="auxilio-acidente">Auxílio-Acidente</option>
+                                <option value="planejamento-previdenciario">Planejamento Previdenciário</option>
+                                <option value="planejamento-rural">Planejamento Rural</option>
+                                <option value="servidor-publico">Servidor Público</option>
+                                <option value="revisao">Revisão de Benefícios</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Conte-nos sobre seu caso</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente sua situação..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fab fa-whatsapp"></i>
+                            Enviar via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="locations">
+        <div class="container">
+            <div class="section-header">
+                <div class="subtitle">Nossos Escritórios</div>
+                <h2>Onde Nos <span class="highlight">Encontrar</span></h2>
+                <p>
+                    Atendemos em três escritórios estrategicamente localizados para melhor atendê-lo.
+                </p>
+            </div>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <!-- Para adicionar foto do escritório, descomente: -->
+                    <!-- <img src="images/escritorio1.jpg" alt="Escritório Santa Maria Forum Offices" class="office-photo"> -->
+                    
+                    <div class="location-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4>Santa Maria - Forum Offices</h4>
+                    <p><strong>Endereço:</strong></p>
+                    <p>Alameda Santiago do Chile, 115</p>
+                    <p>Sala 605, Ed. Forum Offices</p>
+                    <p>CEP 97050-685, Santa Maria/RS</p>
+                    <p><strong>Telefone:</strong></p>
+                    <p>(55) 99611-5164</p>
+                    <p><strong>Horário:</strong></p>
+                    <p>Seg a Sex: 8h às 18h</p>
+                </div>
+                
+                <div class="location-card">
+                    <!-- Para adicionar foto do escritório, descomente: -->
+                    <!-- <img src="images/escritorio2.jpg" alt="Escritório Santa Maria Juscelino Kubitschek" class="office-photo"> -->
+                    
+                    <div class="location-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4>Santa Maria - Juscelino Kubitschek</h4>
+                    <p><strong>Endereço:</strong></p>
+                    <p>Av. Manoel Mallmann Filho, 465</p>
+                    <p>Juscelino Kubitschek</p>
+                    <p>Santa Maria - RS, 97035-500</p>
+                    <p><strong>Horário:</strong></p>
+                    <p>Seg a Sex: 9h às 17h</p>
+                    <p>Sáb: 8h às 12h</p>
+                </div>
+                
+                <div class="location-card">
+                    <!-- Para adicionar foto do escritório, descomente: -->
+                    <!-- <img src="images/escritorio3.jpg" alt="Escritório Dilermando de Aguiar" class="office-photo"> -->
+                    
+                    <div class="location-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4>Dilermando de Aguiar</h4>
+                    <p><strong>Endereço:</strong></p>
+                    <p>Av. Ibicuí, nº 650 - Centro</p>
+                    <p>Dilermando de Aguiar</p>
+                    <p>CEP 97180-000</p>
+                    <p><strong>Horário:</strong></p>
+                    <p>Ter e Qui: 9h às 17h</p>
+                    <p>Atendimento agendado</p>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                    <!-- Map with Google Maps style -->
+                    <defs>
+                        <pattern id="mapGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e8e8e8" stroke-width="0.5"/>
+                        </pattern>
+                        
+                        <linearGradient id="waterGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#a8dadc;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#457b9d;stop-opacity:1" />
+                        </linearGradient>
+                        
+                        <linearGradient id="parkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#c7f9cc;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#80ed99;stop-opacity:1" />
+                        </linearGradient>
+                        
+                        <filter id="pinShadow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#000" flood-opacity="0.3"/>
+                        </filter>
+                    </defs>
+                    
+                    <!-- Map background -->
+                    <rect width="800" height="500" fill="#f2f2f2"/>
+                    <rect width="800" height="500" fill="url(#mapGrid)"/>
+                    
+                    <!-- Water bodies -->
+                    <path d="M0 180 Q100 190 200 185 T400 180 Q500 175 600 180 T800 185" fill="none" stroke="url(#waterGradient)" stroke-width="12" opacity="0.8"/>
+                    <path d="M0 320 Q150 315 300 320 T600 325 Q700 330 800 325" fill="none" stroke="url(#waterGradient)" stroke-width="8" opacity="0.6"/>
+                    
+                    <!-- Parks -->
+                    <ellipse cx="150" cy="120" rx="40" ry="25" fill="url(#parkGradient)" opacity="0.7"/>
+                    <ellipse cx="350" cy="380" rx="60" ry="35" fill="url(#parkGradient)" opacity="0.7"/>
+                    <ellipse cx="580" cy="250" rx="45" ry="30" fill="url(#parkGradient)" opacity="0.7"/>
+                    
+                    <!-- Major Roads -->
+                    <path d="M0 200 L800 200" stroke="#ffffff" stroke-width="6" opacity="0.9"/>
+                    <path d="M0 205 L800 205" stroke="#ffd60a" stroke-width="4"/>
+                    
+                    <path d="M300 0 L300 500" stroke="#ffffff" stroke-width="5" opacity="0.9"/>
+                    <path d="M305 0 L305 500" stroke="#ffd60a" stroke-width="3"/>
+                    
+                    <!-- City areas -->
+                    <rect x="220" y="100" width="160" height="25" fill="rgba(255,255,255,0.9)" stroke="#e0e0e0" stroke-width="1" rx="12"/>
+                    <text x="300" y="118" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="500" fill="#202124">Santa Maria</text>
+                    
+                    <rect x="450" y="270" width="140" height="25" fill="rgba(255,255,255,0.9)" stroke="#e0e0e0" stroke-width="1" rx="12"/>
+                    <text x="520" y="288" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="500" fill="#202124">Dilermando de Aguiar</text>
+                    
+                    <!-- Location pins -->
+                    <g transform="translate(280, 165)" filter="url(#pinShadow)">
+                        <path d="M0,-20 C-8,-20 -15,-13 -15,-5 C-15,3 0,20 0,20 C0,20 15,3 15,-5 C15,-13 8,-20 0,-20 Z" fill="#EA4335"/>
+                        <circle cx="0" cy="-5" r="6" fill="white"/>
+                        <text x="0" y="-1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="8" font-weight="bold" fill="#EA4335">1</text>
+                    </g>
+                    
+                    <g transform="translate(315, 205)" filter="url(#pinShadow)">
+                        <path d="M0,-20 C-8,-20 -15,-13 -15,-5 C-15,3 0,20 0,20 C0,20 15,3 15,-5 C15,-13 8,-20 0,-20 Z" fill="#FBBC04"/>
+                        <circle cx="0" cy="-5" r="6" fill="white"/>
+                        <text x="0" y="-1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="8" font-weight="bold" fill="#FBBC04">2</text>
+                    </g>
+                    
+                    <g transform="translate(500, 320)" filter="url(#pinShadow)">
+                        <path d="M0,-20 C-8,-20 -15,-13 -15,-5 C-15,3 0,20 0,20 C0,20 15,3 15,-5 C15,-13 8,-20 0,-20 Z" fill="#34A853"/>
+                        <circle cx="0" cy="-5" r="6" fill="white"/>
+                        <text x="0" y="-1" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="8" font-weight="bold" fill="#34A853">3</text>
+                    </g>
+                    
+                    <!-- Info panel -->
+                    <g transform="translate(20, 20)">
+                        <rect width="240" height="140" fill="white" stroke="#dadce0" stroke-width="1" rx="8" filter="url(#pinShadow)"/>
+                        <rect width="240" height="30" fill="#4285F4" rx="8"/>
+                        <rect x="0" y="23" width="240" height="7" fill="#4285F4"/>
+                        
+                        <text x="120" y="20" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="500" fill="white">Escritórios - Dra. Luciane</text>
+                        
+                        <circle cx="35" cy="50" r="8" fill="#EA4335"/>
+                        <text x="35" y="55" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="8" font-weight="bold" fill="white">1</text>
+                        <text x="50" y="50" font-family="Roboto, Arial, sans-serif" font-size="10" font-weight="500" fill="#202124">Forum Offices</text>
+                        <text x="50" y="62" font-family="Roboto, Arial, sans-serif" font-size="9" fill="#5f6368">Santa Maria - Centro</text>
+                        
+                        <circle cx="35" cy="85" r="8" fill="#FBBC04"/>
+                        <text x="35" y="90" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="8" font-weight="bold" fill="white">2</text>
+                        <text x="50" y="85" font-family="Roboto, Arial, sans-serif" font-size="10" font-weight="500" fill="#202124">Juscelino Kubitschek</text>
+                        <text x="50" y="97" font-family="Roboto, Arial, sans-serif" font-size="9" fill="#5f6368">Santa Maria</text>
+                        
+                        <circle cx="35" cy="120" r="8" fill="#34A853"/>
+                        <text x="35" y="125" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="8" font-weight="bold" fill="white">3</text>
+                        <text x="50" y="120" font-family="Roboto, Arial, sans-serif" font-size="10" font-weight="500" fill="#202124">Centro</text>
+                        <text x="50" y="132" font-family="Roboto, Arial, sans-serif" font-size="9" fill="#5f6368">Dilermando de Aguiar</text>
+                    </g>
+                    
+                    <!-- Road labels -->
+                    <rect x="380" y="185" width="60" height="18" fill="rgba(255,255,255,0.95)" stroke="#dadce0" stroke-width="1" rx="9"/>
+                    <text x="410" y="197" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="10" font-weight="500" fill="#1a73e8">BR-392</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Não Deixe Seus <span class="highlight">Direitos</span> Para Depois</h2>
+                <p>
+                    Cada dia que passa pode significar valores perdidos em seu benefício. 
+                    Agende uma consulta e descubra como podemos ajudar você a conquistar seus direitos previdenciários.
+                </p>
+                <div class="hero-buttons">
+                    <a href="http://wa.me/5599900447" class="btn-primary">
+                        <i class="fab fa-whatsapp"></i>
+                        Conversar no WhatsApp
+                    </a>
+                    <a href="#servicos" class="btn-secondary">
+                        <i class="fas fa-list"></i>
+                        Ver Todos os Serviços
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Luciane Trindade Advocacia</h4>
+                    <p>Especialista em Direito Previdenciário, dedicada a proteger e valorizar o patrimônio previdenciário de cada cliente com estratégias inovadoras e atendimento humanizado.</p>
+                    <p><strong>OAB/RS:</strong> [Número da OAB]</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <a href="#servicos">Aposentadoria</a>
+                    <a href="#servicos">BPC/LOAS</a>
+                    <a href="#servicos">Salário Maternidade</a>
+                    <a href="#servicos">Benefício por Incapacidade</a>
+                    <a href="#servicos">Pensão por Morte</a>
+                    <a href="#servicos">Auxílio-Acidente</a>
+                    <a href="#servicos">Planejamento Previdenciário</a>
+                    <a href="#servicos">Planejamento Rural</a>
+                    <a href="#servicos">Servidor Público</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fab fa-whatsapp"></i> (55) 99900-0447</p>
+                    <p><i class="fas fa-phone"></i> (55) 99611-5164</p>
+                    <p><i class="fas fa-envelope"></i> contato@lucianetrindade.adv.br</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Santa Maria - RS</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Horário de Atendimento</h4>
+                    <p><strong>Segunda a Sexta:</strong><br>8h às 18h</p>
+                    <p><strong>Sábado:</strong><br>8h às 12h</p>
+                    <p><strong>Domingo:</strong><br>Fechado</p>
+                    <p><em>Atendimento de urgência via WhatsApp</em></p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Luciane Trindade Advocacia. Todos os direitos reservados.</p>
+                <p>Desenvolvido com dedicação para melhor atendê-lo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="http://wa.me/5599900447" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const mobileNav = document.getElementById('mobileNav');
+            const toggle = document.querySelector('.mobile-menu-toggle i');
+            
+            if (mobileNav.classList.contains('active')) {
+                mobileNav.classList.remove('active');
+                toggle.classList.remove('fa-times');
+                toggle.classList.add('fa-bars');
+            } else {
+                mobileNav.classList.add('active');
+                toggle.classList.remove('fa-bars');
+                toggle.classList.add('fa-times');
+            }
+        }
+
+        function closeMobileMenu() {
+            const mobileNav = document.getElementById('mobileNav');
+            const toggle = document.querySelector('.mobile-menu-toggle i');
+            mobileNav.classList.remove('active');
+            toggle.classList.remove('fa-times');
+            toggle.classList.add('fa-bars');
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Create WhatsApp message
+            const message = `Olá Dra. Luciane! Gostaria de conversar sobre meu caso previdenciário.
+
+*Nome:* ${data.nome}
+*Telefone:* ${data.telefone}
+*E-mail:* ${data.email}
+*Tipo de Caso:* ${data.assunto}
+*Descrição:* ${data.mensagem || 'Não informado'}
+
+Aguardo seu retorno para conversarmos. Obrigado!`;
+            
+            // Open WhatsApp
+            const whatsappUrl = `http://wa.me/5599900447?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+            
+            // Show success message
+            alert('Redirecionando para o WhatsApp. Caso não abra automaticamente, copie a mensagem e envie para (55) 99900-0447');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Animate stats on scroll
+        const observerOptions = {
+            threshold: 0.7,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNumbers = entry.target.querySelectorAll('.stat-number');
+                    statNumbers.forEach(stat => {
+                        const target = parseInt(stat.textContent.replace(/\D/g, ''));
+                        animateNumber(stat, target);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        function animateNumber(element, target) {
+            let current = 0;
+            const increment = target / 50;
+            const suffix = element.textContent.replace(/[\d]/g, '');
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + suffix;
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current) + suffix;
+                }
+            }, 30);
+        }
+
+        // Highlight active navigation item on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-menu a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Add active class style
+        const style = document.createElement('style');
+        style.textContent = `
+            .nav-menu a.active {
+                color: var(--accent-orange) !important;
+                position: relative;
+            }
+            .nav-menu a.active::after {
+                content: '';
+                position: absolute;
+                bottom: -5px;
+                left: 0;
+                right: 0;
+                height: 2px;
+                background: var(--accent-orange);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
